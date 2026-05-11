@@ -1,0 +1,57 @@
+# --- DEPENDÊNCIAS ---
+node_modules/
+jspm_packages/
+web_modules/
+
+# --- BUILDS E SAÍDAS ---
+dist/
+build/
+out/
+.next/
+.vuepress/dist
+.temp/
+.cache/
+
+# --- SEGURANÇA (Nunca suba esses arquivos) ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# --- LOGS DE ERRO ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- SISTEMA OPERACIONAL ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# --- EDITORES DE CÓDIGO ---
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+
+# IntelliJ / WebStorm
+.idea/
+*.iwl
+
+# --- FERRAMENTAS DE DESIGN (Opcional) ---
+# Se você costuma baixar arquivos brutos para a pasta do projeto
+*.psd
+*.ai
+*.fig
